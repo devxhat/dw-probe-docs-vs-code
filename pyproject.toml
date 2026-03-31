@@ -1,0 +1,10 @@
+[project]
+name = "kryptonauth"
+version = "3.2.0"
+description = "KryptonAuth: Token-based authentication with JWT and API key support"
+requires-python = ">=3.11"
+dependencies = ["pyjwt>=2.8", "cryptography>=41.0"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
